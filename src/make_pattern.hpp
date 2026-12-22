@@ -4,6 +4,7 @@
 #include <iostream>
 #include <string>
 #include <vector>
+#include <cmath>
 
 class Stockinette{
 public:
@@ -20,8 +21,11 @@ public:
     // calculate rows needed
     int calculateNumRows();
 
-    // calculate decreases
-    //std::vector calculateDecreases(); //returns a vector containing the number and frequency of decreases
+    // calculate number of decrease rows
+    int calculateNumDecreaseRows();
+    
+    //distribute decreases
+    std::string distributeDecreases();
 
 
 private:
@@ -38,6 +42,5 @@ private:
     bool rib_coming;
 
 };
-
 
 #endif MAKE_PATTERN_H
